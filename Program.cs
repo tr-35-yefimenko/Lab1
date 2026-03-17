@@ -1,6 +1,8 @@
-class Hello {
-    public static void Greet() {
+Hello.Greet();
+class Hello
+{
+    public static void Greet()
+    {
         System.Console.WriteLine("Привіт з гілки dev!");
     }
 }
-Hello.Greet();
